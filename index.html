@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 text-white">
+    <nav class="bg-blue-950 text-white flex justify-between align-center m-4 py-4 px-6 rounded-2xl border-white/20 shadow-lg">
+      <a href="#" class="flex items-center gap-2">
+  <span class="bg-white text-blue-900 w-9 h-9 rounded-full flex items-center justify-center">
+    <i class="fa-solid fa-code"></i>
+  </span>
+  <span class="text-xl font-bold">Tech Solutions</span>
+</a>
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="hover:text-orange-300">Home</a>
+        <a href="#" class="hover:text-orange-300">About</a>
+        <a href="#" class="hover:text-orange-300">Services</a>
+        <a href="#" class="hover:text-orange-300">Contact</a>
+        <a href="#" class="flex items-center justify-center bg-orange-500 text-white px-5 py-2 rounded-full font-semibold">Get Started
+        </a>
+      </div>
+    </nav>
+    <section class="relative mx-4 rounded-3xl overflow-hidden h-[600px]">
+  
+  <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=1600" 
+       class="moving-image absolute inset-0 w-full h-full object-cover">
+  
+  <div class="absolute inset-0 bg-blue-950/70"></div>
+
+  <div class="relative z-10 h-full flex flex-col items-center justify-center px-6 text-center">
+    
+    <h1 class="text-4xl md:text-6xl font-bold text-white">
+      We Build Software That <span class="text-orange-500">Grows Your Business</span>
+    </h1>
+
+    <p class="text-gray-200 mt-6 max-w-2xl text-lg">
+      We are a team of passionate developers dedicated to creating innovative software solutions that drive growth and success for your business.
+    </p>
+
+    <div class="flex justify-center gap-8 mt-8 text-white font-bold">
+      <span><i class="fa-solid fa-star text-yellow-400"></i> 4.9/5 Rating</span>
+      <span><i class="fa-solid fa-diagram-project text-orange-500"></i> 120+ Projects</span>
+      <span><i class="fa-solid fa-truck-fast text-orange-500"></i> Fast Delivery</span>
+    </div>
+
+    <div class="flex justify-center gap-4 mt-8">
+      <button class="bg-orange-500 text-white px-8 py-3 rounded-full font-bold">View Projects</button>
+      <button class="border-2 border-white text-white px-8 py-3 rounded-full font-bold">Our Services</button>
+    </div>
+
+  </div>
+</section>
+<section class="bg-gray-50 py-20 px-6">
+ <div class="max-w-6xl mx-auto">
+  <div class="text-center">
+    <span class="text-orange-600 bg-orange-100 px-4 py-1 rounded-full font-bold text-sm">OUR SERVICES</span>
+    <h2 class="text-4xl font-bold mt-8 text-blue-950">What We <span class="text-orange-500">Offer</span></h2>
+    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">From Idea to Launch , we build complete digital Solutions to your business needs.</p>
+    <div class="grid md:grid-cols-3 gap-6 mt-12">
+      <div class="p-8 bg-white rounded-3xl shadow hover:shadow-xl hover:-translate-y-2 transition">
+        <div class="w-14 h-14 bg-orange-100 text-orange-500 rounded-2xl flex justify-center align-center text-2xl py-4 mx-2 my-4">
+          <i class="fa-solid fa-globe"></i>
+        </div>
+        <h3 class="text-xl mt-5 text-blue-950 font-bold">Web Development</h3>
+        <p class="text-gray-600 mt-2">Fast and efficient web development services to bring your ideas to life.</p>
+        <a href="#" class="text-orange-500 font-bold mt-4 inline-block">Learn More<i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="p-8 bg-white rounded-3xl shadow hover:shadow-xl hover:-translate-y-2 transition">
+        <div class="w-14 h-14 bg-orange-100 text-orange-500 rounded-2xl flex justify-center align-center text-2xl py-4 mx-2 my-4">
+          <i class="fa-solid fa-mobile-screen"></i>
+        </div>
+        <h3 class="text-xl mt-5 text-blue-950 font-bold">Mobile Apps</h3>
+        <p class="text-gray-600 mt-2">Fast and efficient mobile app development services for iOS and Android.</p>
+        <a href="#" class="text-orange-500 font-bold mt-4 inline-block">Learn More<i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="p-8 bg-white rounded-3xl shadow hover:shadow-xl hover:-translate-y-2 transition">
+        <div class="w-14 h-14 bg-orange-100 text-orange-500 rounded-2xl flex justify-center align-center text-2xl py-4 mx-2 my-4">
+          <i class="fa-solid fa-pen-ruler"></i>
+        </div>
+        <h3 class="text-xl mt-5 text-blue-950 font-bold">UI/UX Design</h3>
+        <p class="text-gray-600 mt-2">Beautiful and intuitive designs that enhance user experience.</p>
+        <a href="#" class="text-orange-500 font-bold mt-4 inline-block">Learn More<i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      
+ </div>
+</section>
+<!-- About Us Section -->
+<section class="py-24 px-6 bg-white overflow-hidden">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+
+    <!-- Left: Images -->
+    <div class="relative">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1000" 
+           class="rounded-3xl w-full h-[500px] object-cover">
+      
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" 
+           class="absolute -bottom-8 -left-4 md:-left-8 w-56 h-40 object-cover rounded-3xl border-8 border-white shadow-xl hidden md:block">
+      
+      <div class="absolute -top-6 -right-2 md:-right-6 bg-blue-950 text-white px-6 py-4 rounded-2xl shadow-xl text-center">
+        <p class="text-3xl font-bold text-orange-500">8+</p>
+        <p class="text-sm">Years Experience</p>
+      </div>
+
+      <div class="absolute top-1/2 -right-2 md:-right-6 bg-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-3">
+        <i class="fa-solid fa-circle-check text-green-500 text-2xl"></i>
+        <div>
+          <p class="font-bold text-blue-950">120+ Projects</p>
+          <p class="text-sm text-gray-500">Delivered Successfully</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Text -->
+    <div>
+      <span class="bg-orange-100 text-orange-600 px-4 py-1 rounded-full font-bold text-sm">🔥 ABOUT US</span>
+      
+      <h2 class="text-4xl md:text-5xl font-bold text-blue-950 mt-5 leading-tight">
+        We Turn Ideas Into <span class="text-orange-500">Powerful Software</span> That Grows Businesses
+      </h2>
+      
+      <p class="text-gray-600 mt-5 text-lg">
+        Founded in Dar es Salaam, we are a team of developers, designers and problem solvers helping startups and companies build fast, secure and beautiful digital products.
+      </p>
+
+      <div class="grid grid-cols-2 gap-4 mt-8 font-bold text-blue-950">
+        <p><i class="fa-solid fa-circle-check text-orange-500"></i> Expert Team</p>
+        <p><i class="fa-solid fa-circle-check text-orange-500"></i> On-Time Delivery</p>
+        <p><i class="fa-solid fa-circle-check text-orange-500"></i> Modern Technology</p>
+        <p><i class="fa-solid fa-circle-check text-orange-500"></i> 24/7 Support</p>
+      </div>
+
+      <!-- Stats -->
+      <div class="flex gap-10 mt-10 border-t pt-8">
+        <div>
+          <p class="text-3xl font-bold text-blue-950">120+</p>
+          <p class="text-gray-500 text-sm">Projects Done</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold text-blue-950">98%</p>
+          <p class="text-gray-500 text-sm">Happy Clients</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold text-blue-950">15+</p>
+          <p class="text-gray-500 text-sm">Team Members</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-6 mt-10">
+        <button class="bg-orange-500 text-white px-8 py-4 rounded-full font-bold hover:bg-blue-950 transition">
+          Learn More <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-orange-100 text-orange-500 rounded-full flex items-center justify-center text-xl">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500">Call Us Anytime</p>
+            <p class="font-bold text-blue-950">+255 700 000 000</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Projects Section -->
+<section class="py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+
+    <!-- Section Title -->
+    <div class="text-center">
+      <span class="bg-orange-100 text-orange-600 px-4 py-1 rounded-full font-bold text-sm">OUR PROJECTS</span>
+      <h2 class="text-4xl font-bold text-blue-950 mt-4">
+        Recent Work We Are <span class="text-orange-500">Proud Of</span>
+      </h2>
+      <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+        Real projects, real results for real businesses.
+      </p>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="grid md:grid-cols-3 gap-6 mt-12">
+
+      <!-- Project 1 -->
+      <div class="bg-white rounded-3xl shadow overflow-hidden hover:shadow-xl hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800" class="w-full h-52 object-cover">
+        <div class="p-6">
+          <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-xs font-bold">E-COMMERCE</span>
+          <h3 class="text-xl font-bold text-blue-950 mt-3">ShopTanzania</h3>
+          <p class="text-gray-600 mt-2">Online shop with M-Pesa payments. Sales increased by 200% in 3 months.</p>
+          <a href="#" class="text-orange-500 font-bold mt-4 inline-block">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="bg-white rounded-3xl shadow overflow-hidden hover:shadow-xl hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800" class="w-full h-52 object-cover">
+        <div class="p-6">
+          <span class="bg-blue-100 text-blue-950 px-3 py-1 rounded-full text-xs font-bold">MOBILE APP</span>
+          <h3 class="text-xl font-bold text-blue-950 mt-3">AfyaApp</h3>
+          <p class="text-gray-600 mt-2">Hospital booking app used by 50,000+ patients across Tanzania.</p>
+          <a href="#" class="text-orange-500 font-bold mt-4 inline-block">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="bg-white rounded-3xl shadow overflow-hidden hover:shadow-xl hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" class="w-full h-52 object-cover">
+        <div class="p-6">
+          <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-xs font-bold">WEB SYSTEM</span>
+          <h3 class="text-xl font-bold text-blue-950 mt-3">SchoolPro</h3>
+          <p class="text-gray-600 mt-2">School management system for fees, results and attendance.</p>
+          <a href="#" class="text-orange-500 font-bold mt-4 inline-block">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 px-6 bg-blue-950">
+  <div class="max-w-6xl mx-auto">
+
+    <!-- Section Title -->
+    <div class="text-center">
+      <span class="bg-white/10 text-orange-400 px-4 py-1 rounded-full font-bold text-sm">TESTIMONIALS</span>
+      <h2 class="text-4xl font-bold text-white mt-4">
+        What Our Clients <span class="text-orange-500">Say About Us</span>
+      </h2>
+      <p class="text-gray-300 mt-4 max-w-2xl mx-auto">
+        Real reviews from real businesses we have worked with.
+      </p>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <div class="grid md:grid-cols-3 gap-6 mt-12">
+
+      <!-- Testimonial 1 -->
+      <div class="bg-white p-8 rounded-3xl hover:-translate-y-2 transition">
+        <i class="fa-solid fa-quote-left text-4xl text-orange-500"></i>
+        <div class="text-yellow-400 mt-4">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-gray-600 mt-4">
+          "They built our online shop in just 3 weeks. Our sales doubled in the first month. Best decision we ever made!"
+        </p>
+        <div class="flex items-center gap-4 mt-6 border-t pt-5">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" class="w-14 h-14 rounded-full object-cover">
+          <div>
+            <p class="font-bold text-blue-950">Amina Juma</p>
+            <p class="text-sm text-gray-500">CEO, ShopTanzania</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-orange-500 p-8 rounded-3xl hover:-translate-y-2 transition md:-translate-y-4">
+        <i class="fa-solid fa-quote-left text-4xl text-white"></i>
+        <div class="text-white mt-4">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-white mt-4">
+          "Professional, fast and they always pick up the phone. Our hospital app now serves 50,000 patients without any problems."
+        </p>
+        <div class="flex items-center gap-4 mt-6 border-t border-white/30 pt-5">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" class="w-14 h-14 rounded-full object-cover">
+          <div>
+            <p class="font-bold text-white">Dr. Peter Mushi</p>
+            <p class="text-sm text-orange-100">Director, AfyaApp</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-white p-8 rounded-3xl hover:-translate-y-2 transition">
+        <i class="fa-solid fa-quote-left text-4xl text-orange-500"></i>
+        <div class="text-yellow-400 mt-4">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-gray-600 mt-4">
+          "We tried 2 companies before them and failed. This team delivered our school system on time and trained our staff."
+        </p>
+        <div class="flex items-center gap-4 mt-6 border-t pt-5">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200" class="w-14 h-14 rounded-full object-cover">
+          <div>
+            <p class="font-bold text-blue-950">Grace Kimaro</p>
+            <p class="text-sm text-gray-500">Principal, SchoolPro</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- CTA Section -->
+<section class="py-20 px-6">
+  <div class="max-w-6xl mx-auto relative overflow-hidden bg-orange-500 rounded-3xl px-6 py-16 text-center">
+
+    <!-- Decorative Circles -->
+    <div class="absolute -top-10 -left-10 w-40 h-40 bg-white/10 rounded-full"></div>
+    <div class="absolute -bottom-16 -right-10 w-56 h-56 bg-white/10 rounded-full"></div>
+
+    <div class="relative z-10">
+      <span class="bg-white/20 text-white px-4 py-1 rounded-full font-bold text-sm">🚀 LET'S WORK TOGETHER</span>
+      
+      <h2 class="text-4xl md:text-5xl font-bold text-white mt-5">
+        Ready To Build Something Amazing?
+      </h2>
+      
+      <p class="text-orange-100 mt-4 max-w-2xl mx-auto text-lg">
+        Tell us about your project today and get a free consultation and quote within 24 hours.
+      </p>
+
+      <div class="flex flex-col md:flex-row justify-center gap-4 mt-8">
+        <button class="bg-blue-950 text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-blue-950 transition">
+          Start Your Project <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button class="border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-orange-500 transition">
+          <i class="fa-solid fa-phone"></i> +255 700 000 000
+        </button>
+      </div>
+
+      <p class="text-orange-100 text-sm mt-6">
+        <i class="fa-solid fa-circle-check"></i> Free Consultation &nbsp; 
+        <i class="fa-solid fa-circle-check"></i> No Commitment &nbsp; 
+        <i class="fa-solid fa-circle-check"></i> Reply Within 24 Hours
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-6 bg-gray-50">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+
+    <!-- Left: Contact Info -->
+    <div>
+      <span class="bg-orange-100 text-orange-600 px-4 py-1 rounded-full font-bold text-sm">CONTACT US</span>
+      <h2 class="text-4xl font-bold text-blue-950 mt-4">
+        Let's Talk About <span class="text-orange-500">Your Project</span>
+      </h2>
+      <p class="text-gray-600 mt-4">
+        Fill the form and our team will reply within 24 hours. Or reach us directly:
+      </p>
+
+      <div class="space-y-6 mt-10">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div>
+            <p class="font-bold text-blue-950">Our Office</p>
+            <p class="text-gray-600">Kinondoni, Dar es Salaam, Tanzania</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 bg-blue-950 text-white rounded-2xl flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div>
+            <p class="font-bold text-blue-950">Call Us</p>
+            <p class="text-gray-600">+255 700 000 000</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div>
+            <p class="font-bold text-blue-950">Email Us</p>
+            <p class="text-gray-600">info@yourcompany.co.tz</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Media -->
+      <div class="flex gap-3 mt-10">
+        <a href="#" class="w-11 h-11 bg-blue-950 text-white rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="w-11 h-11 bg-blue-950 text-white rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="w-11 h-11 bg-blue-950 text-white rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" class="w-11 h-11 bg-blue-950 text-white rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="w-11 h-11 bg-blue-950 text-white rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <form class="bg-white p-8 rounded-3xl shadow">
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label class="font-bold text-blue-950 text-sm">Your Name</label>
+          <input type="text" placeholder="John Mwangi" class="w-full mt-2 border border-gray-200 rounded-xl px-4 py-3 outline-none focus:border-orange-500">
+        </div>
+        <div>
+          <label class="font-bold text-blue-950 text-sm">Phone Number</label>
+          <input type="tel" placeholder="+255 700 000 000" class="w-full mt-2 border border-gray-200 rounded-xl px-4 py-3 outline-none focus:border-orange-500">
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <label class="font-bold text-blue-950 text-sm">Email Address</label>
+        <input type="email" placeholder="john@example.com" class="w-full mt-2 border border-gray-200 rounded-xl px-4 py-3 outline-none focus:border-orange-500">
+      </div>
+
+      <div class="mt-4">
+        <label class="font-bold text-blue-950 text-sm">Select Service</label>
+        <select class="w-full mt-2 border border-gray-200 rounded-xl px-4 py-3 outline-none focus:border-orange-500 text-gray-600">
+          <option>Web Development</option>
+          <option>Mobile App</option>
+          <option>E-Commerce</option>
+          <option>UI/UX Design</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="mt-4">
+        <label class="font-bold text-blue-950 text-sm">Your Message</label>
+        <textarea rows="4" placeholder="Tell us about your project..." class="w-full mt-2 border border-gray-200 rounded-xl px-4 py-3 outline-none focus:border-orange-500"></textarea>
+      </div>
+
+      <button type="submit" class="w-full bg-orange-500 text-white py-4 rounded-full font-bold mt-6 hover:bg-blue-950 transition">
+        Send Message <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </form>
+
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-blue-950 text-gray-300 pt-20 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-12 pb-12">
+
+    <!-- Column 1: Logo & About -->
+    <div>
+      <div class="flex items-center gap-2">
+        <div class="w-11 h-11 bg-orange-500 text-white rounded-xl flex items-center justify-center text-xl font-bold">T</div>
+        <p class="text-2xl font-bold text-white">Tech<span class="text-orange-500">Nova</span></p>
+      </div>
+      <p class="mt-5">
+        We build modern software that helps businesses in Tanzania and beyond grow faster.
+      </p>
+      <div class="flex gap-3 mt-6">
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-orange-500 hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-orange-500 hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-orange-500 hover:text-white transition"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-orange-500 hover:text-white transition"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div>
+      <h3 class="text-white font-bold text-lg">Quick Links</h3>
+      <div class="w-12 h-1 bg-orange-500 rounded-full mt-3"></div>
+      <ul class="mt-6 space-y-3">
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> Home</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> About Us</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> Services</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> Projects</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Services -->
+    <div>
+      <h3 class="text-white font-bold text-lg">Our Services</h3>
+      <div class="w-12 h-1 bg-orange-500 rounded-full mt-3"></div>
+      <ul class="mt-6 space-y-3">
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> Web Development</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> Mobile Apps</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> E-Commerce</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> UI/UX Design</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition"><i class="fa-solid fa-chevron-right text-orange-500 text-xs"></i> Cloud Solutions</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Newsletter -->
+    <div>
+      <h3 class="text-white font-bold text-lg">Newsletter</h3>
+      <div class="w-12 h-1 bg-orange-500 rounded-full mt-3"></div>
+      <p class="mt-6">Subscribe to get tech tips and offers every week.</p>
+      <form class="flex mt-5 bg-white rounded-full p-1">
+        <input type="email" placeholder="Your email" class="w-full px-4 outline-none text-gray-700 bg-transparent">
+        <button class="bg-orange-500 text-white w-11 h-11 rounded-full shrink-0 hover:bg-blue-950 transition">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+      <p class="mt-6"><i class="fa-solid fa-location-dot text-orange-500"></i> Kinondoni, Dar es Salaam</p>
+      <p class="mt-2"><i class="fa-solid fa-phone text-orange-500"></i> +255 700 000 000</p>
+      <p class="mt-2"><i class="fa-solid fa-envelope text-orange-500"></i> info@technova.co.tz</p>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-white/10 py-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-3 text-sm">
+      <p>© 2026 TechNova. All Rights Reserved.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-orange-500 transition">Privacy Policy</a>
+        <a href="#" class="hover:text-orange-500 transition">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
